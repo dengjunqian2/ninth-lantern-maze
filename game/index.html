@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ninth Lantern — a lantern-keeper maze game</title>
+<meta name="description" content="Light the braziers, read the map that fills as you explore, and reach the marked EXIT gate before the lantern oil dies. 24 campaign levels, 6 modes, 7 maze generators.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32'%3E%3Crect x='8' y='6' width='16' height='22' rx='4' fill='%232b2118' stroke='%23ffb347' stroke-width='2'/%3E%3Cellipse cx='16' cy='18' rx='4' ry='7' fill='%23ffd97a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="800" aria-label="The Ninth Lantern maze game"></canvas>
+  <p id="fallback">The Ninth Lantern needs JavaScript and a canvas. Move with WASD or arrow keys, dash with Shift, click a cell to walk there, press M for the full map.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

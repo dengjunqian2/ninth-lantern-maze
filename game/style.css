@@ -1,0 +1,67 @@
+/* The Ninth Lantern — page shell. The game itself is one canvas that
+   scales to fit while keeping its 1280x800 stage ratio. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #0b0806;
+  color: #f3e5cf;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background:
+    radial-gradient(1100px 620px at 50% 38%, rgba(255, 160, 60, 0.14), rgba(0, 0, 0, 0) 62%),
+    linear-gradient(180deg, #17110b 0%, #0b0806 100%);
+}
+
+#stage {
+  width: min(1280px, 100vw);
+  padding: 10px;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  border-radius: 18px;
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.72),
+    0 0 0 1px rgba(255, 179, 71, 0.22),
+    0 0 90px rgba(255, 140, 40, 0.12);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: pointer;
+}
+
+#fallback {
+  margin: 10px 4px 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #b8a184;
+  text-align: center;
+}
+
+@media (max-width: 720px) {
+  #stage {
+    padding: 4px;
+  }
+  #game {
+    border-radius: 10px;
+  }
+  #fallback {
+    font-size: 12px;
+  }
+}
